@@ -1,0 +1,395 @@
+
+li{
+    padding-left: 20px !important;
+    padding-top: 35px !important;
+
+}
+.nav{
+display: flex !important;
+justify-content: center !important;
+align-items: center !important;
+
+}
+.nav-link:hover{
+    color: orangered !important;
+
+}
+.navbar-brand{
+    padding-left: 20px;
+}
+.container1{
+    background-image:url(/images-for-grandcoffee-website-master/banner-bg.png);
+    height: 100vh;
+    width:100%;
+    object-fit: cover;
+   background-size: cover; 
+   padding-top: 100px;
+    padding-left: 100px;
+   padding-bottom: 100px;
+
+}
+.outtext{
+    width: 100%;
+    float: left;
+    font-size: 60px;
+    color: rgb(37, 37, 37);
+    padding-bottom: 0px;
+
+}
+.coftext{
+    width: 100%;
+    float: left;
+    font-size: 70px;
+    color: rgb(253, 252, 250);
+    font-weight: bold;
+    padding-bottom: 0
+}
+.para{
+    width: 50%;
+    float: left;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    padding-bottom: 30px;
+    margin: 0px;
+
+}
+ .button1{ 
+ background-color: black;
+ width: 170px;
+ float: left;
+ margin-right: 12px;
+ height: 53px;
+ font-size: 14px;
+ border-radius: 0% !important;
+
+
+}
+.button123{
+        background-color: black;
+        color: WHITE;
+        width: 170px;
+        float: left;
+        height: 53px;
+        font-size: 14px;
+        border-radius: 0% !important;
+        margin-left: 470px;
+}
+.button123:hover{
+    background-color: orangered !important;
+    border: none;
+
+}
+.button1:hover{
+    background-color: orangered !important;
+    border: none;
+
+}
+.sliders{
+    margin-top: 80px;
+    margin-left: 500px;
+
+
+
+}
+.previous:hover{
+    color: white;
+    background-color: orangered;
+}
+.nextbtn:hover{
+    color: white;
+    background-color: orangered;
+}
+.previous{
+    font-size: 20px;
+    border: none;
+
+
+}
+.nextbtn{
+    font-size: 20px;
+    margin-left: 15px;
+    border: none;
+}
+
+#gallery{
+    margin-top: 100px;
+}
+.container2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    align-items: center;
+  }
+  
+.container3 {
+display: grid;
+gap: 25px;
+justify-content: center;
+grid-template-columns: repeat(3, 350px);
+}
+
+/* image wrapper */
+.img-box {
+position: relative;
+width: 350px;
+height: 350px;
+}
+
+/* image */
+.img01 {
+width: 100%;
+height: 100%;
+display: block;
+}
+
+/* overlay */
+.overlay {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0, 0, 0, 0.6);
+display: flex;
+justify-content: center;
+align-items: center;
+opacity: 0;
+transition: 0.3s ease;
+}
+
+/* icon */
+.overlay i {
+color: white;
+font-size: 40px;
+}
+/* hover effect */
+.img01:hover {
+    opacity: 0.5;
+}
+
+/* hover effect */
+.img-box:hover .overlay {
+opacity: 1;
+}
+
+.container5{
+    
+    margin-top: 100px;
+    background-image: url(/images-for-grandcoffee-website-master/services-bg.png);
+    background-size: cover;
+    background-attachment: fixed;
+    height: 650px;
+    padding-top: 70px;
+}
+
+.contin5{
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+    /* height: 250px; */
+    /* grid-template-columns: repeat(3, 300px); */
+}
+
+.box{
+    background-color: tomato;
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 40px;
+    width: 300px;
+    height: 300PX;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* Hover */
+.box:hover{
+    background-color:white;
+    transform: translateY(-10px) scale(1.05);
+    height: 350PX;
+}
+
+
+
+/* Overlay */
+.box::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30%;
+    background-color: white;
+    opacity: 0;
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+
+.box:hover::before{
+    opacity: 1;
+}
+
+/* Button */
+
+.but1{
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: black;
+    /* color: white; */
+    opacity: 0;
+    transition: 0.3s ease;
+    z-index: 2;
+}
+/* .but1:hover{
+    background-color: orangered !important;
+
+} */
+/* Hover only affects hovered box */
+.box:hover {
+    background-color: white;
+    transform: translateY(-10px); /* instead of height */
+    /* height: 350px; */
+}
+.testimonial::before,.testimonial::after{
+    content: "";
+    width: 60px;
+    height: 60px;
+    border: 3px solid black;
+
+}
+
+
+
+
+/* Button */
+.but1{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    opacity: 0;
+    z-index: 2;
+    transition: 0.3s ease;
+}
+
+/* Show button on hover */
+.box:hover .but1{
+    opacity: 1;
+}
+.textbox{
+    border-radius: 30px;
+    border: none;
+    margin-top: 30px;
+    width: 400px;
+    height: 50px;
+    padding-left: 30px;
+    font-size: 20px;
+}
+#textarea{
+    margin-top: 30px;
+    border-radius: 50px;
+    border: none;
+    width: 400px;
+    height: 150px;
+    /* text-align: center; */
+    padding-left: 30px;
+    padding-top: 60px;
+    font-size: 20px;
+}
+.sendbutton1{
+    background-color:orangered;
+    color: white;
+    border:none;
+    width: 180px;
+    height: 50px;
+    border-radius: 100px;
+    margin-left: 240px;
+    margin-top: 15px;
+    font-size: 15px;
+
+}
+.sendbutton1:hover{
+    background-color: white;
+    color: black;
+}
+.footersection{
+    display: flex;
+    gap: 100px;
+    height: 250px;
+    background-color: rgb(30, 31, 32);
+    color: white;
+    margin-top: 10px;
+    padding-top: 50px;
+    justify-content: space-around;
+    
+}
+.ul{
+    display: grid;
+    grid-template-columns: auto;
+     /* margin-top: 2px;  */
+     list-style: none; 
+     gap: 2px;
+     padding: 0;
+     padding-bottom: 0;
+}
+.contactusfooter:hover{
+    color: orangered;
+    cursor: pointer;
+}
+.imgfooter:hover{
+    color: orangered;
+    cursor: pointer;
+}
+.carousel-indicators123{
+    margin-top:  40px;
+    text-align: center;
+}
+#button3{
+    width: 40px;
+    height: 15px;
+    background-color: black;
+    border-radius: 10px;
+    border: none;
+
+}
+#button3:hover{
+    background-color: orangered;
+}
+.bordermonila{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-top: 50px;
+}
+.bordermonila::before,
+.bordermonila::after{
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 140px;
+    border: 3px solid black;
+}
+.bordermonila::before{
+    top: 10px;
+    left: 0;
+    border-right: none;
+    border-bottom: none;
+
+
+}
+.bordermonila::after{
+    bottom: 0;
+    right: 0;
+    border-left: none;
+    border-top: none;
+
+}
